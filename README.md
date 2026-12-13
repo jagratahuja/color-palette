@@ -17,7 +17,7 @@ A browser tool for generating five-color hex palettes. Lock colors you want to k
 
 ## Run locally
 
-Use Node.js 18 or later and npm.
+Use Node.js 24 and npm 11.
 
 ```bash
 npm ci
